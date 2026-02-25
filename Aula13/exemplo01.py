@@ -55,4 +55,4 @@ try:
     print(f' Tempo de execução, {fim - inicio}')
 
 except Exception as e:
-    print(f'Erro ')
+    print(f'Erro ao processar os dados {e} ')
